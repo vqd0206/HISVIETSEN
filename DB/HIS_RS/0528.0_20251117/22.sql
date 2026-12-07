@@ -1,0 +1,7 @@
+INSERT INTO HIS_CONFIG (KEY, DEFAULT_VALUE, DESCRIPTION,CONFIG_CODE, MODULE_LINKS) 
+SELECT 'HIS.Aup.BaseUri', '', 
+'Địa chỉ backend AUP (áp dụng cho cả phiên bản aup v1 và aup v2)' , '01216',  ''
+FROM DUAL 
+WHERE NOT EXISTS (SELECT 1 FROM HIS_CONFIG WHERE KEY = 'HIS.Aup.BaseUri');
+
+COMMIT;

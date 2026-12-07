@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<deleteFiles>
+    <file path="HIS.UC.PlusInfo.dll" />
+    <file path="HIS.UC.UCPatientRaw.dll" />
+</deleteFiles>

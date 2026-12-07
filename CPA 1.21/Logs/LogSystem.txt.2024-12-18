@@ -1,0 +1,354 @@
+ERROR 2024-12-18 10:40:08,091 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:40:08,117 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:40:38,089 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:40:38,091 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:41:30,156 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:41:30,158 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:43:08,092 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:43:08,094 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:54:15,337 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:54:15,348 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:54:19,882 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:54:19,886 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:57:25,425 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:57:25,434 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:57:29,668 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 10:57:29,671 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 10:58:36,054 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:00:57,993 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:01:13,955 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-18 11:01:22,600 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-18 11:01:28,990 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 11:05:48,192 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:05:48,194 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:06:02,516 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:06:02,519 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:06:33,855 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:06:33,858 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:07:12,639 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:07:12,641 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:08:44,446 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:08:44,449 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:09:08,490 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:09:08,492 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:09:40,148 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:09:40,151 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:10:02,250 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:10:02,253 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:10:23,880 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:10:23,882 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:17,102 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:17,115 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:21,227 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:21,230 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:41,177 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:41,179 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:58,498 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:11:58,500 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 11:12:35,568 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:12:49,494 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:13:13,122 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"6","NUM_START":6,"NUM_END":6,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 11:13:44,117 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:13:44,121 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 11:13:58,073 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:15:35,631 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"8 -- 10","NUM_START":8,"NUM_END":10,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:15:49,423 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"9 -- 11","NUM_START":9,"NUM_END":11,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:16:14,626 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"10 -- 11","NUM_START":10,"NUM_END":11,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:16:33,639 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"11 -- 12","NUM_START":11,"NUM_END":12,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:16:48,094 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"12","NUM_START":12,"NUM_END":12,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 11:33:58,675 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:33:58,695 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:35:17,216 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:35:17,225 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:37:39,539 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 11:37:39,541 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 11:38:22,999 [1] - ___ado:{"GATE_NAME":"3","FROM_TO":"13","NUM_START":13,"NUM_END":13,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 11:38:57,474 [1] - ___ado:{"GATE_NAME":"1","FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 11:46:04,687 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.ADO.GateNumberADO.SetStartAndEndByStep(Int32 step, RowNumberADO ado)
+
+DEBUG 2024-12-18 11:46:04,712 [1] - ___ado:{"GATE_NAME":"4","FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+INFO 2024-12-18 13:36:16,314 [1] - Nguoi dung chua set delegate goi benh nhan
+
+INFO 2024-12-18 13:36:26,950 [1] - Nguoi dung chua set delegate goi benh nhan
+
+ERROR 2024-12-18 14:42:14,187 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 14:42:19,350 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 14:43:50,606 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+INFO 2024-12-18 14:45:08,153 [1] - Cong khong duoc cau hinh trong file AppConfig - Gate: 01
+
+DEBUG 2024-12-18 14:53:09,320 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"13","NUM_START":13,"NUM_END":13,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-18 14:54:58,753 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 14:55:12,645 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 14:55:36,156 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 14:58:04,378 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:04:05,366 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:04:28,118 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:05:12,684 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 15:38:12,850 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2024-12-18 15:39:15,166 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 15:39:20,832 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:41:00,170 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:41:46,282 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:42:03,701 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"6","NUM_START":6,"NUM_END":6,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 15:44:34,861 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+DEBUG 2024-12-18 15:46:04,300 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:47:46,133 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"8","NUM_START":8,"NUM_END":8,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:48:42,811 [1] - ___ado:{"GATE_NAME":"3","GATE_QUAY":null,"FROM_TO":"9","NUM_START":9,"NUM_END":9,"ROW_NUMBER":3,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+ERROR 2024-12-18 15:49:28,424 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.ADO.GateNumberADO.SetStartAndEndByStep(Int32 step, RowNumberADO ado)
+
+DEBUG 2024-12-18 15:49:28,445 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":null,"FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:49:47,259 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":null,"FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:50:29,838 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":null,"FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:52:17,794 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":null,"FROM_TO":"6","NUM_START":6,"NUM_END":6,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 15:52:30,712 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":null,"FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:45:30,125 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:45:44,578 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"8","NUM_START":8,"NUM_END":8,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:46:10,399 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"8","NUM_START":8,"NUM_END":8,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-18 16:47:33,978 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"9","NUM_START":9,"NUM_END":9,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:49:04,046 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":"Uu Tiên","FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:49:10,969 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":"Uu Tiên","FROM_TO":"8","NUM_START":8,"NUM_END":8,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 16:54:13,966 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"10","NUM_START":10,"NUM_END":10,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:21:08,565 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"11","NUM_START":11,"NUM_END":11,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:24:38,276 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"12","NUM_START":12,"NUM_END":12,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:25:13,547 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"13","NUM_START":13,"NUM_END":13,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:25:40,575 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"14","NUM_START":14,"NUM_END":14,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:25:51,311 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"15","NUM_START":15,"NUM_END":15,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:26:00,035 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"16 -- 17","NUM_START":16,"NUM_END":17,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:26:08,794 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"17 -- 18","NUM_START":17,"NUM_END":18,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:26:22,502 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"18 -- 19","NUM_START":18,"NUM_END":19,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:26:30,839 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"19 -- 20","NUM_START":19,"NUM_END":20,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:26:40,670 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"20 -- 21","NUM_START":20,"NUM_END":21,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:27:43,187 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"21 -- 30","NUM_START":21,"NUM_END":30,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:28:02,437 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"22 -- 31","NUM_START":22,"NUM_END":31,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:28:43,715 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"23","NUM_START":23,"NUM_END":23,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-18 17:29:08,334 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"24 -- 43","NUM_START":24,"NUM_END":43,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+

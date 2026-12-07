@@ -1,0 +1,260 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>HPS.Api</name>
+    </assembly>
+    <members>
+        <member name="M:HPS.Api.Controllers.HisBranchController.GetByUser(HPS.Manager.Requests.HisServiceReqManagement.HisBranchListByUserRequest)">
+            <summary>
+            Lấy danh sách chi nhánh của người dùng
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisConsultationRegController.GetAllByUser(HPS.Manager.Requests.CardManagement.ConsultationRegListByUserRequest)">
+            <summary>
+            Lấy danh sách tư vấn khám trực tuyến của người dùng (KHÔNG phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisConsultationRegController.GetPagingByUser(HPS.Manager.Requests.CardManagement.ConsultationRegPagedListByUserRequest)">
+            <summary>
+            Lấy danh sách tư vấn khám trực tuyến của người dùng (CÓ phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisHospitalController.GetInfo(HPS.Manager.Requests.CardManagement.HisHospitalInfoRequest)">
+            <summary>
+            Lấy thông tin bệnh viện
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisHospitalController.GetAllDocter(HPS.Manager.Requests.HisHospitalManagement.HisHospitalGetAllDocterRequest)">
+            <summary>
+            Lấy danh sách bác sĩ
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisPatientController.GetDetail(HPS.Manager.Requests.CardManagement.HisPatientDetailRequest)">
+            <summary>
+            Lấy thông tin chi tiết bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisPatientController.GetPeopleByCode(HPS.Manager.Requests.HisPatientManagement.HisPatientPeopleGetByCodeRequest)">
+            <summary>
+            Lấy thông tin chủ thẻ
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisServiceReqController.GetAllByUser(HPS.Manager.Requests.HisServiceReqManagement.HisServiceReqListByUserRequest)">
+            <summary>
+            Lấy danh sách khám trực tuyến của người dùng (Không phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HisServiceReqController.GetPagingByUser(HPS.Manager.Requests.HisServiceReqManagement.HisServiceReqPagedListByUserRequest)">
+            <summary>
+            Lấy danh sách tư vấn khám trực tuyến của người dùng (CÓ phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsCardController.GetAll(HPS.Manager.Requests.CardManagement.CardListRequest)">
+            <summary>
+            Lấy danh sách thẻ KCB Thông Minh (KHÔNG phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsCardController.GetPaging(HPS.Manager.Requests.CardManagement.CardPagedListRequest)">
+            <summary>
+            Lấy danh sách thẻ KCB Thông Minh (CÓ phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.ConsultationRegCreate(HPS.Manager.Requests.CardManagement.HpsPatientConsultationRegCreateRequest)">
+            <summary>
+            Đăng ký tư vấn khám trực tuyến
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.HeinCardCheck(HPS.Manager.Requests.HpsPatientServiceManagement.HpsHeinCardCheckRequest)">
+            <summary>
+            Kiểm tra thông tin thẻ bhyt
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.ConsultationRegGetTopForPeople(HPS.Manager.Requests.HisServiceReqManagement.HisConsultationRegListGetTopForPeopleRequest)">
+            <summary>
+            Lấy top tư vấn khám của chủ thẻ
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetPagingByPeople(HPS.Manager.Requests.HisServiceReqManagement.HpsTreatmentGetPagingByPeopleRequest)">
+            <summary>
+            lấy danh sách điều trị của chủ thẻ (Có phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetOrder(HPS.Manager.Requests.HpsPatientServiceManagement.HpsPatientServiceGetOrderRequest)">
+            <summary>
+            Lấy số thứ tự chờ khám của bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetFeeInfo(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentGetFeeInfoRequest)">
+            <summary>
+            Lấy thông tin viện phí của hồ sơ
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.DocumentGetPagingByTreatment(HPS.Manager.Requests.HpsPatientServiceManagement.HpsDocumentGetPagingByTreatmentRequest)">
+            <summary>
+            Lấy thông tin văn bản của bệnh nhân(Có phân trang)
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.ConsultationRegCancel(HPS.Manager.Requests.HpsPatientServiceManagement.HpsConsultationRegCancelRequest)">
+            <summary>
+            Hủy đăng ký trực tuyến
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.ConsultationGetRegister(HPS.Manager.Requests.ConsultationRegManagement.ConsultationRegGetRegisterRequest)">
+            <summary>
+            Lấy thông tin chờ khám
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.NotificationSend(HPS.Manager.Requests.CardManagement.HpsPatientServiceNotificationSendRequest)">
+            <summary>
+            Gửi thông báo cho bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetLastByPeople(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentGetLastByPeopleRequest)">
+            <summary>
+            lấy hồ sơ khám chữa bệnh mới đăng ký
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetPrescription(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentGetPrescriptionRequest)">
+            <summary>
+             lấy danh sách đơn thuốc của hồ sơ điều tri
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentGetDetail(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentGetDetailRequest)">
+            <summary>
+             lấy thông tin chi tiết hồ sơ điều trị theo mã
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentTransQRDeposit(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentTransQrDepositRequest)">
+            <summary>
+            Tạm thu dịch vụ
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.TreatmentTransQRCheck(HPS.Manager.Requests.HpsPatientServiceManagement.HpsTreatmentTransQRCheckRequest)">
+            <summary>
+            Kiểm tra trạng thái yêu cầu thanh toán
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.ExamRegister(HPS.Manager.Requests.HpsPatientServiceManagement.HpsServiceReqExamRegisterRequest)">
+            <summary>
+            Đăng ký khám tại viện
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientSignAuthUpdate(HPS.Manager.Requests.HpsPatientSignAuthManagement.HpsPatientSignAuthUpdateRequet)">
+            <summary>
+            Cập nhật yêu cầu ký
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientSignAuthGet(HPS.Manager.Requests.HpsPatientSignAuthManagement.HpsPatientSignAuthGetRequet)">
+            <summary>
+            Lấy yêu cầu ký
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientCertificateCreate(HPS.Manager.Requests.HpsPatientCertificaeManagement.HpsPatientCertificateCreateRequest)">
+            <summary>
+            Tạo chứng thư ký điện tử
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientCertificateUpdate(HPS.Manager.Requests.HpsPatientCertificaeManagement.HpsPatientCertificateCreateRequest)">
+            <summary>
+            Cập nhật chứng thư ký điện tử
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientDocumentGet(HPS.Manager.Requests.HpsDocumentManagement.HpsPatientDocumentGetRequest)">
+            <summary>
+            Lấy danh sách văn bản cần ký của bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientDocumentDetailGet(HPS.Manager.Requests.HpsPatientDocumentManagement.HpsPatientDocumentDetailGetRequest)">
+            <summary>
+            lấy chi tiết văn bản của bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientEmrlGet(HPS.Manager.Requests.HpsPatientDocumentManagement.HpsPatientEmrGetRequest)">
+            <summary>
+            lấy chi tiết điểm ký văn bản của bệnh nhân
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientSignPdfHsm(HpsPatientSignPdfHsmRequest)">
+            <summary>
+            Bệnh nhân Ký văn bản
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:HPS.Api.Controllers.HpsPatientServiceController.PatientSignReject(HPS.Manager.Requests.HpsPatientDocumentManagement.HpsPatientSignRejectRequest)">
+            <summary>
+            Bệnh nhân từ chối ký văn bản
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

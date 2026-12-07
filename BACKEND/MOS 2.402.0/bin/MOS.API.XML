@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MOS.API</name>
+    </assembly>
+    <members>
+        <member name="M:MOS.API.Base.ApiResult.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Xu ly ket qua truoc khi tra ve client
+            </summary>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Base.ApiResultZip.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Xu ly ket qua truoc khi tra ve client
+            </summary>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.AcsUserController.List">
+            <summary>
+            Lấy danh mục người dùng
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisServiceReqController.RegisterKiosk(MOS.API.Base.ApiParam{MOS.SDO.HisRegisterKioskSDO})">
+            <summary>
+            Phuc vu tich hop TW can tho
+            </summary>
+            <param name="param"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.List(System.Int64,System.Int64,System.Nullable{System.Boolean},System.String,System.String,System.String,System.Nullable{System.Boolean},System.Nullable{System.Int64},System.Nullable{System.Int64})">
+            <summary>
+            Lấy danh sách yêu cầu xét nghiệm
+            </summary>
+            <param name="fromTime"></param>
+            <param name="toTime"></param>
+            <param name="isSpecimen"></param>
+            <param name="roomTypeCode"></param>
+            <param name="kskContractCode"></param>
+            <param name="executeDepartmentCode"></param>
+            <param name="hasContract"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.RequestOrder(MOS.API.Base.ApiParam{System.Int64})">
+            <summary>
+            Gửi lại yêu cầu xét nghiệm
+            </summary>
+            <param name="param"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.GetByCode(System.String,System.Nullable{System.Boolean})">
+            <summary>
+            Lấy yêu cầu xét nghiệm theo mã phiếu yêu cầu
+            </summary>
+            <param name="serviceReqCode"></param>
+            <param name="isSpecimen"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.GetByTurnCode(System.String,System.Nullable{System.Boolean})">
+            <summary>
+            Lấy danh sách xét nghiệm theo mã lượt chỉ định
+            </summary>
+            <param name="turnCode"></param>
+            <param name="isSpecimen"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.UpdateResult(MOS.API.Base.ApiParam{MOS.TDO.HisTestResultTDO})">
+            <summary>
+            Cập nhật kết quả xét nghiệm
+            </summary>
+            <param name="param"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.UpdateResultAnonymous(MOS.API.Base.ApiParam{MOS.TDO.HisTestResultTDO})">
+            <summary>
+            Cập nhật kết quả xét nghiệm
+            </summary>
+            <param name="param"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.UpdateSpecimen(MOS.API.Base.ApiParam{MOS.TDO.HisTestServiceReqTDO})">
+            <summary>
+            Cập nhật dịch vụ khi LIS đã lấy dữ liệu
+            </summary>
+            <param name="param"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestServiceReqController.GetByTreatmentCode(System.String,System.Nullable{System.Boolean})">
+            <summary>
+            Lấy yêu cầu xét nghiệm theo mã điều trị
+            </summary>
+            <param name="treatmentCode"></param>
+            <param name="isSpecimen"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisPatientTypeController.List">
+            <summary>
+            Lấy danh sách đối tượng bệnh nhân
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:MOS.API.Controllers.HisDepartmentController.List">
+            <summary>
+            Lấy danh mục khoa
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:MOS.API.Controllers.HisInfusionSumController">
+            <summary>
+            Tong hop phuc hoi chuc nang
+            </summary>
+        </member>
+        <member name="T:MOS.API.Controllers.HisCareSumController">
+            <summary>
+            Tong hop phuc hoi chuc nang
+            </summary>
+        </member>
+        <member name="T:MOS.API.Controllers.HisRehaSumController">
+            <summary>
+            Tong hop phuc hoi chuc nang
+            </summary>
+        </member>
+        <member name="M:MOS.API.Controllers.HisTestIndexController.List">
+            <summary>
+            Lấy danh mục chỉ số xét nghiệm
+            </summary>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

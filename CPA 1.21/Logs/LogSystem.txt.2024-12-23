@@ -1,0 +1,12 @@
+DEBUG 2024-12-23 11:19:03,206 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-23 11:19:43,454 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-23 11:21:30,438 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-23 11:23:12,930 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-23 11:23:25,611 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-23 11:23:34,036 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":null,"FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":1,"CheckChange":false,"CountChange":0}___
+

@@ -1,0 +1,6 @@
+Nếu browser bị lỗi thì cần xóa các dll sau nếu có
+Owin.dll
+Microsoft.Owin.Security.dll
+Microsoft.Owin.Host.SystemWeb.dll
+Microsoft.Owin.Cors.dll
+Microsoft.Owin.dll

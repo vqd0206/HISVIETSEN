@@ -1,0 +1,48 @@
+ERROR 2025-11-19 17:21:53,449 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:21:53,526 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:21:53,527 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:21:53,528 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:04,179 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:04,180 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:04,181 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:04,182 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:36,497 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:36,506 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:36,507 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-11-19 17:22:36,507 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+

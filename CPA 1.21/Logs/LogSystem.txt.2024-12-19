@@ -1,0 +1,26 @@
+DEBUG 2024-12-19 08:03:33,911 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"1 -- 20","NUM_START":1,"NUM_END":20,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 08:58:06,125 [1] - ___ado:{"GATE_NAME":"2","GATE_QUAY":"B?o Hi?m","FROM_TO":"2 -- 21","NUM_START":2,"NUM_END":21,"ROW_NUMBER":2,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 08:59:17,910 [1] - ___ado:{"GATE_NAME":"1","GATE_QUAY":"Uu Tiên","FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":1,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:03:01,531 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Yêu C?u","FROM_TO":"1","NUM_START":1,"NUM_END":1,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:03:54,941 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"2","NUM_START":2,"NUM_END":2,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:44:31,125 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"3","NUM_START":3,"NUM_END":3,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:44:52,163 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"4","NUM_START":4,"NUM_END":4,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:52:57,672 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"5","NUM_START":5,"NUM_END":5,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 09:59:11,131 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"6","NUM_START":6,"NUM_END":6,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":27}___
+
+DEBUG 2024-12-19 10:26:55,054 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"6","NUM_START":6,"NUM_END":6,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":false,"CountChange":0}___
+
+DEBUG 2024-12-19 10:27:45,182 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"3006","NUM_START":6,"NUM_END":6,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":true,"CountChange":0}___
+
+DEBUG 2024-12-19 10:27:58,472 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"7","NUM_START":7,"NUM_END":7,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":true,"CountChange":27}___
+
+DEBUG 2024-12-19 11:46:35,405 [1] - ___ado:{"GATE_NAME":"4","GATE_QUAY":"Thanh toán","FROM_TO":"8","NUM_START":8,"NUM_END":8,"ROW_NUMBER":4,"PATIENT_NAME":null,"DOB":0,"STT":null,"STEP":0,"CheckChange":true,"CountChange":27}___
+

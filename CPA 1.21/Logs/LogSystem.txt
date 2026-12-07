@@ -1,0 +1,16 @@
+ERROR 2025-12-29 14:44:16,293 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-12-29 14:44:16,338 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-12-29 14:44:16,339 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+
+ERROR 2025-12-29 14:44:16,340 [1] - 
+System.IndexOutOfRangeException: Index was outside the bounds of the array.
+   at CPA.frmConfigCallPatient.SetGridRowDataSource()
+

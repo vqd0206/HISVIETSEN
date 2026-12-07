@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MCH.API</name>
+    </assembly>
+    <members>
+        <member name="M:MCH.API.Base.ApiResult.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Xu ly ket qua truoc khi tra ve client
+            </summary>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MCH.API.Base.ApiResultZip.ExecuteAsync(System.Threading.CancellationToken)">
+            <summary>
+            Xu ly ket qua truoc khi tra ve client
+            </summary>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

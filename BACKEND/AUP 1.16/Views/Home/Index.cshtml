@@ -1,0 +1,28 @@
+﻿<div>
+    <h3 style="text-align: center">AUP</h3>
+    <div>
+        <ol>
+			<li>Backend cho hệ thống tự động cập nhật phiên bản phần mềm</li>
+            <li>Phiên bản: 1.16 64 bit</li>    
+            <li><input type="button" value="Cập nhật file phiên bản phần mềm" onclick="updateFileChecksum()" /></li>       
+        </ol>
+    </div>
+</div>
+
+<script>
+    function updateFileChecksum() {
+        var postData = { Data: {}}
+        $.ajax({
+            url: '/api/AupVersion/UpdateFileChecksum',
+            type: 'POST',
+            contentType: 'application/json',
+            data: JSON.stringify(postData),
+            success: function () {
+                alert('Cập nhật thành công');
+            },
+            error: function () {
+                alert('Cập nhật thất bại');
+            }
+        });
+}
+</script>

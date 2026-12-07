@@ -1,0 +1,260 @@
+DEBUG 2025-09-12 14:54:57,500 [1] - LIST ALL START_____:[]___
+
+DEBUG 2025-09-12 14:54:57,513 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:54:57,513 [1] - AFTER CLEAR_____:[]___
+
+DEBUG 2025-09-12 14:55:06,788 [1] - 1__False___Data:  ___lstAll:[{"ExpMestId":0,"OrderNumber":3,"GateCode":null,"IsPriority":false,"OrderTime":20250912143659,"IsCalling":false,"CallTime":null,"CountChange":80,"PatientName":"GÓI VT 1 TR "}]___
+
+DEBUG 2025-09-12 14:55:07,745 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,745 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,745 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,750 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,751 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,751 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,752 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,752 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:07,752 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,723 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,724 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,724 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,739 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,740 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:10,740 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:11,438 [5] - ___ado:{"ExpMestId":0,"OrderNumber":3,"GateCode":"1","IsPriority":false,"OrderTime":20250912143659,"IsCalling":true,"CallTime":20250912145506,"CountChange":78,"PatientName":"GÓI VT 1 TR "}___
+
+DEBUG 2025-09-12 14:55:13,695 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:13,695 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:13,695 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:13,701 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:13,701 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:13,701 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,636 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,636 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,637 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,658 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,658 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:16,658 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,628 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,628 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,628 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,634 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,634 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:19,634 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,542 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,542 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,543 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,548 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,548 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:22,548 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,624 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,624 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,624 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,629 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,629 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:25,629 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,623 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,623 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,623 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,641 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,641 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:28,641 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,472 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,472 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,472 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,489 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,489 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:32,489 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,626 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,626 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,627 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,632 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,632 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:34,632 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:37,619 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:37,619 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:37,619 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:37,626 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:37,626 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:37,627 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:40,794 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:40,794 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:40,794 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:40,798 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:40,799 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:40,799 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145536}]___
+
+DEBUG 2025-09-12 14:55:54,916 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:55:54,916 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:55:54,916 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:49,000 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:49,000 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":7,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:56:49,000 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:49,307 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548},{"OrderNumber":7,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:56:49,307 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":7,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:56:49,307 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548},{"OrderNumber":7,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:56:51,904 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548},{"OrderNumber":7,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:56:51,905 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:56:51,905 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:51,908 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:51,908 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:56:51,908 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:54,897 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:54,898 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:56:54,898 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:54,900 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:54,900 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:56:54,900 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:57,824 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:56:57,824 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:56:57,824 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:09,309 [1] - LIST ALL START_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:09,309 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":2,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:57:09,309 [1] - AFTER CLEAR_____:[{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:14,905 [1] - 1__False___Data:  ___lstAll:[{"ExpMestId":0,"OrderNumber":2,"GateCode":null,"IsPriority":false,"OrderTime":null,"IsCalling":false,"CallTime":null,"CountChange":80,"PatientName":"SINH TTTTTAAA1111 "},{"ExpMestId":0,"OrderNumber":3,"GateCode":"1","IsPriority":false,"OrderTime":20250912143659,"IsCalling":false,"CallTime":20250912145548,"CountChange":45,"PatientName":"GÓI VT 1 TR "}]___
+
+DEBUG 2025-09-12 14:57:15,754 [1] - LIST ALL START_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:15,754 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":2,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:57:15,754 [1] - AFTER CLEAR_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:15,763 [1] - LIST ALL START_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:15,763 [1] - 1___INPUT:  ___:[{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":2,"CallTime":null}]___
+
+DEBUG 2025-09-12 14:57:15,763 [1] - AFTER CLEAR_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:57:40,269 [23] - ___ado:{"ExpMestId":0,"OrderNumber":2,"GateCode":"1","IsPriority":false,"OrderTime":null,"IsCalling":true,"CallTime":20250912145714,"CountChange":78,"PatientName":"SINH TTTTTAAA1111 "}___
+
+DEBUG 2025-09-12 14:58:21,326 [1] - LIST ALL START_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:58:21,326 [1] - 1___INPUT:  ___:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:58:21,326 [1] - AFTER CLEAR_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:59:16,829 [1] - LIST ALL START_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 14:59:16,829 [1] - 1___INPUT:  ___:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145506}]___
+
+DEBUG 2025-09-12 14:59:16,829 [1] - AFTER CLEAR_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 15:00:32,915 [1] - LIST ALL START_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 15:00:32,915 [1] - 1___INPUT:  ___:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":4,"CallTime":null}]___
+
+DEBUG 2025-09-12 15:00:32,915 [1] - AFTER CLEAR_____:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145548}]___
+
+DEBUG 2025-09-12 15:04:26,145 [1] - LIST ALL START_____:[]___
+
+DEBUG 2025-09-12 15:04:26,159 [1] - 1___INPUT:  ___:[{"OrderNumber":2,"CallTime":20250912145714},{"OrderNumber":3,"CallTime":20250912145506},{"OrderNumber":7,"CallTime":null},{"OrderNumber":4,"CallTime":null}]___
+
+DEBUG 2025-09-12 15:04:26,159 [1] - AFTER CLEAR_____:[]___
+
+DEBUG 2025-09-12 15:04:39,664 [5] - ___ado:{"ExpMestId":0,"OrderNumber":2,"GateCode":"1","IsPriority":false,"OrderTime":20250912145707,"IsCalling":true,"CallTime":20250912150439,"CountChange":77,"PatientName":"SINH TTTTTAAA1111 "}___
+
+DEBUG 2025-09-12 15:05:33,563 [6] - ___ado:{"ExpMestId":0,"OrderNumber":2,"GateCode":"1","IsPriority":false,"OrderTime":20250912145707,"IsCalling":true,"CallTime":20250912150533,"CountChange":7,"PatientName":"SINH TTTTTAAA1111 "}___
+
+DEBUG 2025-09-12 15:11:45,880 [4] - ___ado:{"ExpMestId":0,"OrderNumber":2,"GateCode":"1","IsPriority":false,"OrderTime":20250912145707,"IsCalling":true,"CallTime":20250912151143,"CountChange":38,"PatientName":"SINH TTTTTAAA1111 "}___
+
